@@ -18,7 +18,7 @@ option java_package = "ua.gov.diia.types.ds.molecules";
  */
 message ListItemMlc {
   optional string id = 1;
-  string label = 2;
+  optional string label = 2;
   optional string description = 3;
   optional string logoLeft = 4;
   optional ListItemMlcIcon iconLeft = 5;
