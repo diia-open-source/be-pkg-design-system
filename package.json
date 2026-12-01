@@ -1,6 +1,6 @@
 {
     "name": "@diia-inhouse/design-system",
-    "version": "5.35.4",
+    "version": "5.36.0",
     "description": "Design system types and utils",
     "license": "MIT",
     "author": "diia-team",
@@ -35,7 +35,7 @@
     "devDependencies": {
         "@bufbuild/buf": "1.73.0",
         "@bufbuild/protobuf": "2.16.0",
-        "@diia-inhouse/configs": "7.5.0",
+        "@diia-inhouse/configs": "7.6.0",
         "@diia-inhouse/oxc-config": "6.2.2",
         "lockfile-lint": "5.1.0",
         "oxfmt": "0.72.0",

@@ -11,6 +11,7 @@ import "designSystem/molecules/imageCardMlc.proto";
 import "designSystem/molecules/listItemMlc.proto";
 import "designSystem/molecules/paginationMessageMlc.proto";
 import "designSystem/organisms/contentCardOrg.proto";
+import "designSystem/organisms/listItemGroupOrg.proto";
 
 option java_multiple_files = true;
 option java_package = "ua.gov.diia.types.ds.organisms";
@@ -35,4 +36,5 @@ message PaginationListOrgItem {
   optional ua.gov.diia.types.ds.molecules.PaginationMessageMlc paginationMessageMlc = 8;
   optional ua.gov.diia.types.ds.organisms.ContentCardOrg contentCardOrg = 9;
   optional ua.gov.diia.types.ds.molecules.CardExpandableMlc cardExpandableMlc = 10;
+  optional ua.gov.diia.types.ds.organisms.ListItemGroupOrg listItemGroupOrg = 11;
 }

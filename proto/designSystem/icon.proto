@@ -280,6 +280,7 @@ enum Icon {
   exit = 330;
   attentionColor = 331;
   attentionIndicator = 332;
+  minusCircle = 333;
 
-  // next 333
+  // next 334
 }
