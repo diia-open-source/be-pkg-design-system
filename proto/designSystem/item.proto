@@ -25,6 +25,7 @@ import "designSystem/molecules/blackCardMlc.proto";
 import "designSystem/molecules/btnIconPlainGroupMlc.proto";
 import "designSystem/molecules/btnLoadIconPlainGroupMlc.proto";
 import "designSystem/molecules/btnSlideMlc.proto";
+import "designSystem/molecules/cardExpandableMlc.proto";
 import "designSystem/molecules/cardMlc.proto";
 import "designSystem/molecules/collapsibleTitleMlc.proto";
 import "designSystem/molecules/emptyStateMlc.proto";
@@ -242,6 +243,8 @@ message DSTopGroupItem {
   optional ua.gov.diia.types.ds.atoms.StaticTickerAtm staticTickerAtm = 8;
   optional ua.gov.diia.types.ds.organisms.CenterChipTabsOrg centerChipTabsOrg = 9;
   optional ua.gov.diia.types.ds.molecules.NavigationPanelLogoMlc navigationPanelLogoMlc = 10;
+  optional ua.gov.diia.types.ds.molecules.CardExpandableMlc cardExpandableMlc = 11;
+  optional ua.gov.diia.types.ds.atoms.SpacerAtm spacerAtm = 12;
 }
 
 message DSBottomGroupItem {
